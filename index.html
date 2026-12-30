@@ -1,0 +1,189 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Happy birthday Loka</title>
+<meta name="claude:search" content="A birthday website for Loka with polaroid photos, silent video clips and an envelope that opens to a letter.">
+<link href="fonts/google-0.css" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}*{box-sizing:border-box;margin:0}
+body{background:#2a0716 radial-gradient(circle at 50% 0,#7a1f45,#2a0716 70%) fixed;color:#fff3ec;font-family:Nunito,sans-serif;text-align:center;overflow-x:hidden;min-height:100vh}
+section{display:none;padding:28px 14px;max-width:760px;margin:auto}section.on{display:block}
+h1{font:400 clamp(3.3rem,15vw,6rem)/1.2 'Great Vibes',cursive;color:#ffe3b0;text-shadow:0 3px 8px #000a;margin:26px 0;padding:14px 4px;border-block:2px solid #ffe3b066}
+.g{columns:2;column-gap:16px;padding:10px}.g.s{columns:2}figure{break-inside:avoid;display:inline-block;width:100%;margin-bottom:18px;border-radius:6px}
+figure{background:#fffaf5;padding:7px 7px 24px;transform:rotate(calc(var(--r) / 2));box-shadow:0 10px 24px #0007}
+img,video{width:100%;height:auto;display:block}
+@media(min-width:620px){.g{columns:3}}
+button{font:700 1.15rem Nunito,sans-serif;background:#ffd9a0;color:#3b0d2e;border:0;border-radius:40px;padding:15px 38px;margin:28px;cursor:pointer;box-shadow:0 0 22px #ffd9a088}
+#env{position:relative;width:min(300px,85vw);height:200px;margin:25vh auto 0;background:#f4b6c8;border-radius:8px;cursor:pointer;padding:0;display:block;overflow:hidden}
+#env:before{content:"";position:absolute;inset:0;background:#e88dab;clip-path:polygon(0 0,100% 0,50% 60%)}
+#env.open{animation:p .6s infinite alternate}@keyframes p{to{scale:1.08}}b{position:fixed;left:50%;top:50%;pointer-events:none;z-index:9;animation:q 2.2s ease-out forwards}@keyframes q{from{translate:-50% -50%;scale:.2}70%{opacity:1}to{translate:var(--x) var(--y);scale:1.4;rotate:200deg;opacity:0}}
+#env span{position:absolute;left:50%;top:55%;translate:-50% -50%;font-size:2.2rem}
+.tap{font:700 2rem 'Great Vibes',cursive;margin-top:14px;animation:b 1s infinite alternate}@keyframes b{to{translate:0 -8px}}
+#letter{display:none;background:#fff8f0;color:#3d0a22;border:3px double #c98a3c;border-radius:10px;padding:34px 24px;margin:12vh auto;max-width:480px;font:800 1.3rem/1.9 Nunito,'PageEmoji',sans-serif;animation:o .8s}@keyframes o{from{opacity:0;transform:translateY(60px) scale(.8)}}
+i{position:fixed;bottom:-30px;font-style:normal;pointer-events:none;animation:f 9s linear infinite;opacity:.6}@keyframes f{to{translate:0 -110vh;rotate:40deg}}
+@media(prefers-reduced-motion:reduce){i,.tap{animation:none}i{display:none}}
+
+#env2{position:relative;width:min(320px,86vw);height:214px;margin:0 auto;padding:0;border-radius:12px;background:linear-gradient(160deg,#ffd9a0,#e8a35f);overflow:hidden;box-shadow:0 0 40px #ffb3ccaa;animation:p 1s infinite alternate}
+#env2:before{content:"";position:absolute;inset:0;background:#c9486f;clip-path:polygon(0 0,100% 0,50% 62%)}
+#env2 span{position:absolute;left:50%;top:58%;translate:-50% -50%;font-size:3rem}
+#end{display:none;width:100%}.sc{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;padding:8px 0}
+.sc figure{width:29%;max-width:110px;padding:3px 3px 8px;margin:0;animation:pop .9s backwards}.sc figure:nth-child(even){translate:0 9px}
+@keyframes pop{from{opacity:0;transform:translateY(120px) scale(.1) rotate(200deg)}}
+.msg{background:#fff8f0;color:#3d0a22;font:800 1.15rem/2 Cairo,'PageEmoji',sans-serif;padding:22px 18px;margin:14px 0;border-radius:12px;border:3px double #c98a3c;animation:o 1s}
+.grp{display:grid;grid-template-columns:1fr 1fr;gap:6px;align-items:center}.grp img,.grp video{max-height:34vh;object-fit:contain}
+section{min-height:96vh;flex-direction:column;justify-content:center;align-items:center;animation:in .8s}section.on{display:flex}
+@keyframes in{from{opacity:0;transform:translateY(30px) scale(.96)}}
+.big{width:100%;max-width:440px;padding:12px 12px 16px;border-radius:14px;box-shadow:0 20px 50px #000a,0 0 0 2px #e8b86d}
+.big img,.big video{max-height:66vh;object-fit:contain}
+figcaption{color:#3d0a22;font:800 1.25rem/1.8 Cairo,'PageEmoji',sans-serif;padding-top:12px}
+.g{columns:5;column-gap:6px;width:100%}.g figure{padding:3px;margin-bottom:6px}
+.heart{font-size:6rem;animation:p 1s infinite alternate}
+.back{background:transparent;color:#ffe3b0;border:2px solid #ffe3b0}
+@media(max-width:560px){.g{columns:3}}
+
+@font-face{font-family:'PageEmoji';src:url('fonts/emoji.woff2') format('woff2');font-display:swap;unicode-range:U+2661,U+2728,U+2764,U+2B06,U+FE0F,U+1F337-1F33A,U+1F382,U+1F48C,U+1F490,U+1F496,U+1F49D,U+1F60B,U+1F60D,U+1F62D,U+1F63B,U+1F970,U+1F979}
+@font-face{font-family:'PageEmoji';src:url('fonts/emoji2.woff2') format('woff2');font-display:swap;unicode-range:U+1F618}
+#cakepage{justify-content:center}
+.cakewrap{display:flex;justify-content:center;margin:4px 0 0;-webkit-tap-highlight-color:transparent}
+.cakewrap svg{width:min(84vw,330px);height:auto;display:block;filter:drop-shadow(0 18px 30px #0009)}
+.cakewrap .flame{transform-box:fill-box;transform-origin:50% 100%;animation:fl 1.7s ease-in-out infinite alternate}
+@keyframes fl{from{transform:scale(1) rotate(-2.5deg)}to{transform:scale(1.08) rotate(2.5deg)}}
+.warmglow{transition:opacity .9s ease}
+#cakepage.out .flame{display:none}
+#cakepage.out .warmglow{opacity:.18}
+.smoke{opacity:0;transform-box:fill-box;transform-origin:50% 100%}
+#cakepage.out .smoke{animation:smk 3s ease-out .05s forwards}
+#cakepage.out .smoke.s2{animation-delay:.35s}
+@keyframes smk{0%{opacity:0;transform:translateY(8px) scale(.55)}18%{opacity:.6}100%{opacity:0;transform:translateY(-52px) scale(1.7)}}
+.hintwrap{display:flex;flex-direction:column;align-items:center;margin:-4px auto 0}
+.hintwrap .arrow{width:31px;height:43px;opacity:.96;animation:bob 1.9s ease-in-out infinite alternate;filter:drop-shadow(0 2px 6px #0006)}
+.hintrow{display:flex;align-items:center;justify-content:center;margin:0 auto;max-width:430px;
+ color:#ffe3b0;font:800 1.05rem/1.5 Cairo,'PageEmoji',sans-serif;animation:bob 1.9s ease-in-out infinite alternate}
+@keyframes bob{from{transform:translateY(3px)}to{transform:translateY(-4px)}}
+.hintwrap.done{display:none}
+.cakecap{max-width:430px;margin:14px auto 0}
+.wish{display:none;max-width:446px;margin:12px auto 0;padding:20px 14px;font-size:1.05rem;line-height:1.95;background:linear-gradient(#fff5dd,#ffe6b8);border-color:#e8b86d;box-shadow:0 0 0 3px #e8b86d55,0 16px 36px #0007,0 0 26px #ffcf7a55}
+.wish.show{display:block;animation:wishIn 1s cubic-bezier(.2,.9,.25,1.05)}
+@keyframes wishIn{from{opacity:0;transform:translateY(18px) scale(.94)}}
+#cakepage.tapmode .cakewrap{animation:tap 1.5s ease-in-out infinite alternate}
+@keyframes tap{from{transform:scale(1)}to{transform:scale(1.035)}}
+@media(prefers-reduced-motion:reduce){.cakewrap .flame,.hintrow,.wish.show{animation:none}}
+</style></head><body><section class="on"><h1>For Loka ♡</h1><div class="heart">💝</div><button onclick="nx()">Tap her Loka</button></section><section><figure class="big"><img src="img/01.jpg" alt="Loka memory"><figcaption dir="rtl">هنا القمر و هو صغير بضحته العسل دي 🥹❤️</figcaption></figure><button onclick="nx()">Tap her Loka</button></section><section><figure class="big"><img src="img/02.jpg" alt="Loka memory"><figcaption dir="rtl">اول صورة خدناها معبعض بحبها اوي بجد ❤️</figcaption></figure><button onclick="nx()">Tap her Loka</button></section><section><figure class="big"><video class="clip" src="video/01.mp4" muted playsinline loop preload="metadata"></video><figcaption dir="rtl">عسسسسولة اوي يلوكااااا 🥹❤️❤️</figcaption></figure><button onclick="nx()">Tap her Loka</button></section><section><figure class="big"><img src="img/03.jpg" alt="Loka memory"><figcaption dir="rtl">اول خروجة بجد بحب الايام دي اويي ❤️😍</figcaption></figure><button onclick="nx()">Tap her Loka</button></section><section><figure class="big"><video class="clip" src="video/04.mp4" muted playsinline loop preload="metadata"></video><figcaption dir="rtl">كان يوم حلو اوي بجد مش هنساه و امبسط اوي لما لقيتك مبسوطة 🥹❤️❤️</figcaption></figure><button onclick="nx()">Tap her Loka</button></section><section><figure class="big"><img src="img/04.jpg" alt="Loka memory"><figcaption dir="rtl">كنتي دايما مختلفة و مميزة عن الباقي من اول معرفتك ❤️❤️</figcaption></figure><button onclick="nx()">Tap her Loka</button></section><section><figure class="big"><video class="clip" src="video/02.mp4" muted playsinline loop preload="metadata"></video><figcaption dir="rtl">اول فيديو معبعض بجد حلو اوي ❤️✨</figcaption></figure><button onclick="nx()">Tap her Loka</button></section><section><figure class="big"><div class="grp"><img src="img/05.jpg" alt="Loka memory"><img src="img/06.jpg" alt="Loka memory"><img src="img/07.jpg" alt="Loka memory"><img src="img/08.jpg" alt="Loka memory"></div><figcaption dir="rtl">بدأنا زيارات و كنت ببقى طاير من الفرحة كدا وانا معاكي 🥹❤️❤️</figcaption></figure><button onclick="nx()">Tap her Loka</button></section><section><figure class="big"><img src="img/09.jpg" alt="Loka memory"><figcaption dir="rtl">اليوم دا انتي فرحتيني اوي بجد و كنتي اخر شياكة يلوكا ❤️😻</figcaption></figure><button onclick="nx()">Tap her Loka</button></section><section><figure class="big"><video class="clip" src="video/03.mp4" muted playsinline loop preload="metadata"></video><figcaption dir="rtl">احلي لوكي في الدنيا والله 🥰😍😍</figcaption></figure><button onclick="nx()">Tap her Loka</button></section><section><figure class="big"><video class="clip" src="video/05.mp4" muted playsinline loop preload="metadata"></video><figcaption dir="rtl">والله سكر يلوكاااا 😍🥹🥰🥰</figcaption></figure><button onclick="nx()">Tap her Loka</button></section><section><figure class="big"><img src="img/10.jpg" alt="Loka memory"><figcaption dir="rtl">خدوووود والله قمر يلوكا كنتي وحشاني اوي اليوم دا و بتوحشيني علطول 🥹❤️❤️</figcaption></figure><button onclick="nx()">Tap her Loka</button></section><section><figure class="big"><div class="grp"><img src="img/11.jpg" alt="Loka memory"><img src="img/12.jpg" alt="Loka memory"><img src="img/13.jpg" alt="Loka memory"><img src="img/14.jpg" alt="Loka memory"></div><figcaption dir="rtl">قمر والله يلوكااااا بجد بحب كل صورنا معبعض 😻❤️❤️</figcaption></figure><button onclick="nx()">Tap her Loka</button></section><section><figure class="big"><img src="img/15.jpg" alt="Loka memory"><figcaption dir="rtl">فاكر اليوم دا و فاكر كنت بقولك اية هنا 😭❤️❤️</figcaption></figure><button onclick="nx()">Tap her Loka</button></section><section><figure class="big"><img src="img/16.jpg" alt="Loka memory"><figcaption dir="rtl">قمر حتى وانتي تعبانة 🥹❤️❤️</figcaption></figure><button onclick="nx()">Tap her Loka</button></section><section><figure class="big"><figcaption dir="rtl">كل سنة وانتي طيبة يا احلى لوكااا عمري ما هنسى اي ذكرى حلوة لينا معبعض و اللي اتعرض دا جزء بسيط من ايامنا الحلوة بس خليكي متأكدة يلوكا هتفضلي في عقلي و قلبي ❤️❤️</figcaption></figure><button onclick="nx()">Tap her Loka</button></section><section><div class="sc"><figure style="--r:-6deg"><img src="img/17.jpg" alt="us"></figure><figure style="--r:5deg"><img src="img/18.jpg" alt="us"></figure><figure style="--r:-3deg"><img src="img/19.jpg" alt="us"></figure><figure style="--r:-6deg"><img src="img/20.jpg" alt="us"></figure><figure style="--r:5deg"><img src="img/21.jpg" alt="us"></figure><figure style="--r:-3deg"><img src="img/22.jpg" alt="us"></figure></div><h1>happy birthday<br>my sweet Loka 🎂</h1><div class="sc"><figure style="--r:-6deg"><img src="img/23.jpg" alt="us"></figure><figure style="--r:5deg"><img src="img/24.jpg" alt="us"></figure><figure style="--r:-3deg"><img src="img/25.jpg" alt="us"></figure><figure style="--r:-6deg"><img src="img/26.jpg" alt="us"></figure><figure style="--r:5deg"><img src="img/27.jpg" alt="us"></figure><figure style="--r:-3deg"><img src="img/28.jpg" alt="us"></figure></div><button onclick="nx()">Tap her Loka</button></section><section><div id="box"><button id="env" aria-label="Open the letter" onclick="openIt()"><span>💌</span></button><div class="tap">⬆<br>Tap</div></div>
+<div id="letter"><img src="img/29.jpg" alt="mini you" style="border-radius:8px;margin-bottom:20px">Happy birthday Loka,<br>You are the most beautiful girl I've ever seen. Every time I look into your brown eyes, I get lost in them. My happiest moments are with you, you are my world. Your sweet smile hasn't changed at all. ♡<br>🌹🌸🌷<br><button onclick="nx()">Tap her Loka</button></div></section>
+<section id="cakepage"><div class="cakewrap" id="cakebtn" role="button" tabindex="0" aria-label="cake"><svg viewBox="0 0 360 360" role="img" aria-label="birthday cake"><defs>
+<linearGradient id="cakeA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff8e8"/><stop offset=".55" stop-color="#fbe7c2"/><stop offset="1" stop-color="#eccf9d"/></linearGradient>
+<linearGradient id="cakeB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe3ec"/><stop offset=".6" stop-color="#f8bcd0"/><stop offset="1" stop-color="#e996b3"/></linearGradient>
+<linearGradient id="cakeC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff9ee"/><stop offset="1" stop-color="#f2d7a8"/></linearGradient>
+<linearGradient id="frost" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffdf9"/><stop offset="1" stop-color="#ffeede"/></linearGradient>
+<linearGradient id="candleG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffc2d9"/><stop offset=".5" stop-color="#f277a8"/><stop offset="1" stop-color="#d93f78"/></linearGradient>
+<linearGradient id="plateG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e6cb"/><stop offset="1" stop-color="#c89a63"/></linearGradient>
+<radialGradient id="flameG" cx=".5" cy=".72" r=".62"><stop offset="0" stop-color="#fff8c4"/><stop offset=".42" stop-color="#ffc93f"/><stop offset="1" stop-color="#ff6a1e"/></radialGradient>
+<radialGradient id="glowG" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd27a" stop-opacity=".85"/><stop offset="1" stop-color="#ffb03a" stop-opacity="0"/></radialGradient>
+<linearGradient id="shadeH" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".12"/><stop offset=".2" stop-color="#000" stop-opacity="0"/><stop offset=".7" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></linearGradient>
+<radialGradient id="warm" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff9ec2" stop-opacity=".55"/><stop offset="1" stop-color="#ff9ec2" stop-opacity="0"/></radialGradient>
+</defs><ellipse class="warmglow" cx="180" cy="235" rx="168" ry="132" fill="url(#warm)"/><ellipse cx="180" cy="334" rx="150" ry="15" fill="#000" opacity=".45"/><ellipse cx="180" cy="325" rx="146" ry="17" fill="url(#plateG)"/><ellipse cx="180" cy="321" rx="120" ry="11" fill="#fff" opacity=".28"/><rect x="46" y="240" width="268" height="80" rx="18" fill="url(#cakeA)"/><rect x="46" y="240" width="268" height="80" rx="18" fill="url(#shadeH)"/><path d="M46.0 246.0 q 14.9 17.0 29.8 0 q 14.9 17.0 29.8 0 q 14.9 17.0 29.8 0 q 14.9 17.0 29.8 0 q 14.9 17.0 29.8 0 q 14.9 17.0 29.8 0 q 14.9 17.0 29.8 0 q 14.9 17.0 29.8 0 q 14.9 17.0 29.8 0 L314.0 226.0 L46.0 226.0 Z" fill="#fffaf2"/><rect x="86.0" y="236.0" width="15.0" height="30.0" rx="7.5" fill="#fffaf2"/><rect x="152.0" y="236.0" width="15.0" height="30.0" rx="7.5" fill="#fffaf2"/><rect x="232.0" y="236.0" width="15.0" height="30.0" rx="7.5" fill="#fffaf2"/><rect x="64.5" y="278.2" width="11" height="3.6" rx="1.8" fill="#ff9ec2" transform="rotate(-18 70.0 280.0)"/><rect x="94.5" y="290.2" width="11" height="3.6" rx="1.8" fill="#ffd27a" transform="rotate(24 100.0 292.0)"/><rect x="122.5" y="278.2" width="11" height="3.6" rx="1.8" fill="#9fe3c8" transform="rotate(-18 128.0 280.0)"/><rect x="170.5" y="290.2" width="11" height="3.6" rx="1.8" fill="#ff9ec2" transform="rotate(24 176.0 292.0)"/><rect x="200.5" y="278.2" width="11" height="3.6" rx="1.8" fill="#ffd27a" transform="rotate(-18 206.0 280.0)"/><rect x="232.5" y="290.2" width="11" height="3.6" rx="1.8" fill="#9fe3c8" transform="rotate(24 238.0 292.0)"/><rect x="260.5" y="278.2" width="11" height="3.6" rx="1.8" fill="#ff9ec2" transform="rotate(-18 266.0 280.0)"/><rect x="286.5" y="290.2" width="11" height="3.6" rx="1.8" fill="#ffd27a" transform="rotate(24 292.0 292.0)"/><circle cx="62.0" cy="316.0" r="3.6" fill="#ffe9c4"/><circle cx="96.0" cy="316.0" r="3.6" fill="#ffe9c4"/><circle cx="130.0" cy="316.0" r="3.6" fill="#ffe9c4"/><circle cx="164.0" cy="316.0" r="3.6" fill="#ffe9c4"/><circle cx="198.0" cy="316.0" r="3.6" fill="#ffe9c4"/><circle cx="232.0" cy="316.0" r="3.6" fill="#ffe9c4"/><circle cx="266.0" cy="316.0" r="3.6" fill="#ffe9c4"/><circle cx="300.0" cy="316.0" r="3.6" fill="#ffe9c4"/><ellipse cx="180" cy="242" rx="104" ry="9" fill="#000" opacity=".13"/><rect x="88" y="176" width="184" height="66" rx="15" fill="url(#cakeB)"/><rect x="88" y="176" width="184" height="66" rx="15" fill="url(#shadeH)"/><path d="M88.0 182.0 q 13.1 14.0 26.3 0 q 13.1 14.0 26.3 0 q 13.1 14.0 26.3 0 q 13.1 14.0 26.3 0 q 13.1 14.0 26.3 0 q 13.1 14.0 26.3 0 q 13.1 14.0 26.3 0 L272.0 165.0 L88.0 165.0 Z" fill="#fffaf2"/><rect x="112.0" y="172.0" width="13.0" height="24.0" rx="6.5" fill="#fffaf2"/><rect x="168.0" y="172.0" width="13.0" height="24.0" rx="6.5" fill="#fffaf2"/><rect x="222.0" y="172.0" width="13.0" height="24.0" rx="6.5" fill="#fffaf2"/><rect x="102.5" y="222.2" width="11" height="3.6" rx="1.8" fill="#fff" transform="rotate(-22 108.0 224.0)"/><rect x="134.5" y="212.2" width="11" height="3.6" rx="1.8" fill="#ffd27a" transform="rotate(20 140.0 214.0)"/><rect x="190.5" y="222.2" width="11" height="3.6" rx="1.8" fill="#fff" transform="rotate(-22 196.0 224.0)"/><rect x="226.5" y="212.2" width="11" height="3.6" rx="1.8" fill="#9fe3c8" transform="rotate(20 232.0 214.0)"/><circle cx="104.0" cy="238.0" r="3.2" fill="#ffe9c4"/><circle cx="134.0" cy="238.0" r="3.2" fill="#ffe9c4"/><circle cx="164.0" cy="238.0" r="3.2" fill="#ffe9c4"/><circle cx="194.0" cy="238.0" r="3.2" fill="#ffe9c4"/><circle cx="224.0" cy="238.0" r="3.2" fill="#ffe9c4"/><circle cx="254.0" cy="238.0" r="3.2" fill="#ffe9c4"/><ellipse cx="180" cy="178" rx="64" ry="8" fill="#000" opacity=".13"/><rect x="126" y="118" width="108" height="60" rx="13" fill="url(#cakeC)"/><rect x="126" y="118" width="108" height="60" rx="13" fill="url(#shadeH)"/><path d="M126.0 124.0 q 10.8 12.0 21.6 0 q 10.8 12.0 21.6 0 q 10.8 12.0 21.6 0 q 10.8 12.0 21.6 0 q 10.8 12.0 21.6 0 L234.0 109.0 L126.0 109.0 Z" fill="#fffaf2"/><rect x="142.0" y="114.0" width="12.0" height="20.0" rx="6.0" fill="#fffaf2"/><rect x="196.0" y="114.0" width="12.0" height="20.0" rx="6.0" fill="#fffaf2"/><circle cx="94" cy="186" r="7" fill="#e23a5e"/><circle cx="92" cy="184" r="2.2" fill="#fff" opacity=".7"/><circle cx="266" cy="186" r="7" fill="#e23a5e"/><circle cx="264" cy="184" r="2.2" fill="#fff" opacity=".7"/><path d="M158 64 v-9" stroke="#6b3a1f" stroke-width="3.4" stroke-linecap="round"/><path d="M205 62 v-9" stroke="#6b3a1f" stroke-width="3.4" stroke-linecap="round"/><path d="M141 78 C 141 60 176 60 176 78 C 176 92 142 102 140 116 L 178 116" fill="none" stroke="url(#candleG)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="205" cy="90" rx="16" ry="24" fill="none" stroke="url(#candleG)" stroke-width="13"/><path d="M147 70 C 150 64 160 62 166 66" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" opacity=".55"/><ellipse cx="199" cy="74" rx="3" ry="6" fill="#fff" opacity=".45"/><g class="flame"><ellipse cx="158" cy="40" rx="24" ry="27" fill="url(#glowG)"/><path d="M158 54 C 145 42 151 26 158 13 C 165 26 171 42 158 54 Z" fill="url(#flameG)"/><path d="M158 48 C 152 40 155 32 158 26 C 161 32 164 40 158 48 Z" fill="#fffbe0" opacity=".95"/></g><g class="flame"><ellipse cx="205" cy="40" rx="24" ry="27" fill="url(#glowG)"/><path d="M205 54 C 192 42 198 26 205 13 C 212 26 218 42 205 54 Z" fill="url(#flameG)"/><path d="M205 48 C 199 40 202 32 205 26 C 208 32 211 40 205 48 Z" fill="#fffbe0" opacity=".95"/></g><g class="smoke "><circle cx="158" cy="44" r="5" fill="#cfc6d6"/><circle cx="161" cy="38" r="7" fill="#ded6e3"/><circle cx="156" cy="30" r="9" fill="#e8e2ec"/></g><g class="smoke s2"><circle cx="205" cy="44" r="5" fill="#cfc6d6"/><circle cx="208" cy="38" r="7" fill="#ded6e3"/><circle cx="203" cy="30" r="9" fill="#e8e2ec"/></g></svg></div><div class="hintwrap" id="hintwrap"><svg class="arrow" viewBox="0 0 44 60" aria-hidden="true"><path d="M22 5 L22 43" fill="none" stroke="#ffd9a0" stroke-width="5" stroke-linecap="round"/><path d="M10 33 L22 48 L34 33" fill="none" stroke="#ffd9a0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="hintrow" id="hintrow" dir="rtl"><span id="hinttxt">انفخي على الشمع يلوكا</span></div></div><div class="msg cakecap" dir="rtl">اجمل ملوكا و احلى حد يتم ال 20</div><div class="msg wish" id="wish" dir="rtl">كل سنه وانت طيبه يا احلى لوكا 😘❤️❤️</div><button onclick="nx()">Tap her Loka</button></section><section><div id="box2"><button id="env2" aria-label="Open" onclick="openEnd()"><span>💖</span></button><div class="tap">⬆<br>Tap loka</div></div><div id="end"><div class="sc"><figure style="--r:-9deg;animation-delay:0.00s"><img src="img/30.jpg" alt="us"></figure><figure style="--r:7deg;animation-delay:0.09s"><img src="img/31.jpg" alt="us"></figure><figure style="--r:-5deg;animation-delay:0.18s"><img src="img/32.jpg" alt="us"></figure><figure style="--r:10deg;animation-delay:0.27s"><img src="img/33.jpg" alt="us"></figure><figure style="--r:-7deg;animation-delay:0.36s"><img src="img/34.jpg" alt="us"></figure><figure style="--r:4deg;animation-delay:0.45s"><img src="img/35.jpg" alt="us"></figure><figure style="--r:-9deg;animation-delay:0.54s"><img src="img/36.jpg" alt="us"></figure><figure style="--r:7deg;animation-delay:0.63s"><img src="img/37.jpg" alt="us"></figure><figure style="--r:-5deg;animation-delay:0.72s"><img src="img/38.jpg" alt="us"></figure></div><div class="msg" dir="rtl">مش هقولك انتي احلى بنت لأن دي حاجة مفهاش كلام انتي بجد احلى و انضف حد انا قابلته، فيكي راحة مش طبيعية عمري محسيتها مع حد غير ، علطول قمر و جميلة يلوكا يخدوووود انتي ، كل سنة وانتي طيبة يروحي و عقبال سنين كتير يلوكا و تحققي كل اللي بتحلمي بيه يارب ، اجمل بسبوووسة والله ❤️❤️🥰</div><div class="sc"><figure style="--r:10deg;animation-delay:0.81s"><img src="img/39.jpg" alt="us"></figure><figure style="--r:-7deg;animation-delay:0.90s"><img src="img/40.jpg" alt="us"></figure><figure style="--r:4deg;animation-delay:0.99s"><img src="img/41.jpg" alt="us"></figure><figure style="--r:-9deg;animation-delay:1.08s"><img src="img/42.jpg" alt="us"></figure><figure style="--r:7deg;animation-delay:1.17s"><img src="img/43.jpg" alt="us"></figure><figure style="--r:-5deg;animation-delay:1.26s"><img src="img/44.jpg" alt="us"></figure><figure style="--r:10deg;animation-delay:1.35s"><img src="img/45.jpg" alt="us"></figure><figure style="--r:-7deg;animation-delay:1.44s"><img src="img/46.jpg" alt="us"></figure><figure style="--r:4deg;animation-delay:1.53s"><img src="img/47.jpg" alt="us"></figure></div><button class="back" onclick="location.reload()">من الأول ↺</button></div></section><audio id="song" preload="auto" src="song.mp3"></audio><script>
+const START=0; // بداية الكوبليه بالثواني
+const S=document.querySelectorAll('section'),a=document.getElementById('song');
+let songOn=false;
+function play(){
+  if(songOn||!a.getAttribute('src'))return;
+  if(START>0&&a.readyState>=1){try{a.currentTime=START}catch(e){}}
+  const p=a.play();
+  if(p&&p.then){p.then(()=>{songOn=true}).catch(()=>{})}else{songOn=true}
+}
+a.addEventListener('ended',()=>{try{a.currentTime=START}catch(e){}const p=a.play();if(p&&p.catch)p.catch(()=>{})});
+/* الأغنية تبدأ أول ما حد يلمس الشاشة: لمس، دوس، أو كليك */
+['pointerdown','touchstart','click','keydown'].forEach(t=>document.addEventListener(t,play,{capture:true,passive:true}));
+function openIt(){if(env.classList.contains('open'))return;env.classList.add('open');
+for(let k=0;k<60;k++){const f=document.createElement('b');f.textContent=['🌹','🌸','🌷','🌺','💐'][k%5];const g=Math.random()*6.28,d=80+Math.random()*260;f.style.cssText=`--x:${Math.cos(g)*d}px;--y:${Math.sin(g)*d*1.4}px;font-size:${22+Math.random()*24}px;animation-delay:${Math.random()*.6}s`;document.body.append(f);setTimeout(()=>f.remove(),3200)}
+setTimeout(()=>{box.style.display='none';letter.style.display='block'},1300)}
+let cur=0;function nx(){go(cur+1)}
+function go(n){cur=n;document.querySelectorAll("video").forEach(v=>v.pause());S.forEach((s,i)=>s.classList.toggle('on',i==n));scrollTo(0,0);S[n].querySelectorAll("video").forEach(v=>{v.muted=true;const p=v.play();if(p&&p.catch)p.catch(()=>{})})}
+function openEnd(){box2.style.display="none";end.style.display="block";scrollTo(0,0)}
+for(let k=0;k<14;k++){const e=document.createElement('i');e.textContent=k%3?'♡':'✨';e.style.cssText=`left:${Math.random()*96}%;animation-delay:-${Math.random()*9}s;font-size:${14+Math.random()*18}px;color:#ffb3cc`;document.body.append(e)}
+
+/* مفيش تشغيل تلقائي: المتصفحات بتمنعه، فالتشغيل بيبدأ مع أول لمسة */
+
+/* ==== cake page: blow (mic) with tap fallback ==== */
+(function(){
+  var sec=document.getElementById('cakepage'); if(!sec) return;
+  var cake=document.getElementById('cakebtn');
+  var row=document.getElementById('hintwrap');
+  var hintEl=document.getElementById('hinttxt');
+  var wishEl=document.getElementById('wish');
+  var ASK_HINT='لحظة… بجيب المايك';
+  var LISTEN_HINT='بسمعك… انفخي';
+  var TAP_HINT='اضغطي على الشمع يلوكا';
+  var LOW_TH=88, RMS_TH=0.05, HOLD_MS=280, TAP_AFTER_MS=15000;
+  var mode='idle', stream=null, actx=null, raf=0, hold=0, prev=0, started=0;
+  function stopMic(){
+    if(raf){cancelAnimationFrame(raf);raf=0;}
+    if(stream){try{stream.getTracks().forEach(function(t){t.stop()});}catch(e){} stream=null;}
+    if(actx){try{actx.close();}catch(e){} actx=null;}
+  }
+  function blowOut(){
+    if(mode==='out') return;
+    mode='out'; stopMic();
+    sec.classList.add('out');
+    if(wishEl) wishEl.classList.add('show');
+    if(row) row.classList.add('done');
+  }
+  function fallback(){
+    if(mode==='out') return;
+    mode='fallback';
+    hintEl.textContent=TAP_HINT;
+    sec.classList.add('tapmode');
+  }
+  function listen(){
+    var an=actx.createAnalyser(); an.fftSize=1024; an.smoothingTimeConstant=0.25;
+    actx.createMediaStreamSource(stream).connect(an);
+    var freq=new Uint8Array(an.frequencyBinCount), time=new Uint8Array(an.fftSize);
+    var binHz=actx.sampleRate/an.fftSize;
+    var lowMax=Math.max(4,Math.min(an.frequencyBinCount,Math.round(420/binHz)));
+    mode='listening'; hintEl.textContent=LISTEN_HINT;
+    started=performance.now(); prev=started; hold=0;
+    function tick(ts){
+      raf=requestAnimationFrame(tick);
+      var dt=Math.min(90,ts-prev); prev=ts;
+      an.getByteFrequencyData(freq);
+      var low=0,i; for(i=1;i<lowMax;i++) low+=freq[i];
+      low=low/(lowMax-1);
+      an.getByteTimeDomainData(time);
+      var sum=0,v; for(i=0;i<time.length;i++){v=(time[i]-128)/128; sum+=v*v;}
+      var rms=Math.sqrt(sum/time.length);
+      window.__cake={low:low,rms:rms,hold:hold};
+      if(low>LOW_TH && rms>RMS_TH) hold+=dt; else hold=Math.max(0,hold-dt*1.7);
+      if(hold>=HOLD_MS){blowOut();return;}
+      if(ts-started>TAP_AFTER_MS && !sec.classList.contains('tapmode')) sec.classList.add('tapmode');
+    }
+    raf=requestAnimationFrame(tick);
+  }
+  function ask(){
+    if(mode!=='idle') return;
+    mode='asking'; hintEl.textContent=ASK_HINT;
+    var md=navigator.mediaDevices;
+    if(!md||!md.getUserMedia){fallback();return;}
+    var AC=window.AudioContext||window.webkitAudioContext;
+    if(!AC){fallback();return;}
+    try{ actx=new AC(); if(actx.state==='suspended'&&actx.resume) actx.resume(); }catch(e){ actx=null; }
+    var pr;
+    try{ pr=md.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false}}); }
+    catch(e){ fallback(); return; }
+    Promise.resolve(pr).then(function(st){
+      if(mode==='out'){try{st.getTracks().forEach(function(t){t.stop()});}catch(e){} return;}
+      stream=st;
+      if(!actx){ fallback(); return; }
+      var r=actx.resume?actx.resume():null;
+      return Promise.resolve(r).then(function(){ if(mode!=='out') listen(); });
+    }).catch(function(){ fallback(); });
+  }
+  function onTap(e){
+    if(mode==='idle'){ ask(); return; }
+    if(mode==='fallback'){ blowOut(); return; }
+    if(mode==='listening' && sec.classList.contains('tapmode')){ blowOut(); }
+  }
+  cake.addEventListener('pointerdown',function(e){ if(e.cancelable) e.preventDefault(); onTap(e); },{passive:false});
+  cake.addEventListener('touchstart',function(e){ if(!window.PointerEvent){ if(e.cancelable) e.preventDefault(); onTap(e);} },{passive:false});
+  cake.addEventListener('click',function(e){ if(!window.PointerEvent) onTap(e); });
+  cake.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); onTap(e);} });
+  new MutationObserver(function(){ if(!sec.classList.contains('on')) stopMic(); }).observe(sec,{attributes:true,attributeFilter:['class']});
+  document.addEventListener('visibilitychange',function(){ if(document.hidden) stopMic(); });
+})();
+</script></body></html>
